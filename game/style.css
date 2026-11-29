@@ -1,0 +1,39 @@
+/* Ember Clash page shell: dark backdrop, centred canvas, one hint line. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #160a24;
+  color: #f5ead9;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.stage-wrap {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(960px, 96vw);
+  height: auto;
+  display: block;
+  border: 3px solid #ffd23e;
+  border-radius: 12px;
+  box-shadow: 0 12px 48px rgba(0, 0, 0, 0.6);
+  background: #2b1a4e;
+  image-rendering: auto;
+}
+
+.hint {
+  margin: 0;
+  max-width: 960px;
+  text-align: center;
+  font-size: 14px;
+  line-height: 1.5;
+  color: rgba(245, 234, 217, 0.75);
+}
